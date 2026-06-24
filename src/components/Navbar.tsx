@@ -47,7 +47,7 @@ export function Navbar() {
           About
         </button>
         <button
-          onClick={() => scrollTo("contact")}
+          onClick={() => scrollTo("footer")}
           className="hover:text-black dark:hover:text-white transition-colors"
         >
           Contact

@@ -1,7 +1,10 @@
 import { ArrowUpRight } from "lucide-react";
 export function Footer() {
   return (
-    <footer className="py-12 mt-12 border-t border-gray-200 dark:border-zinc-800 flex flex-col sm:flex-row justify-between items-center gap-6 text-sm text-gray-500 dark:text-gray-400 transition-colors duration-300">
+    <footer
+      id="footer"
+      className="py-12 mt-12 border-t border-gray-200 dark:border-zinc-800 flex flex-col sm:flex-row justify-between items-center gap-6 text-sm text-gray-500 dark:text-gray-400 transition-colors duration-300"
+    >
       <div className="flex gap-6">
         <a
           href="mailto:etunere@gmail.com"
